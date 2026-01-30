@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NoteFlask Index</title>
+    <link rel="stylesheet" href="/styles/styles.css">
+</head>
+<body>
+<div id="container">
+    <h1><img id="logo" src="images/notepad.png" alt="notepad">NoteFlask</h1>
+    <div id="create"><a href="/create">Create new Note</a></div>
+    {% if notes %}
+        <ul>
+        {% for n in notes %}
+        <li >
+            <a class="note-entry" href="/edit/{{ n.id }}">
+                {# Display the text of the note or (blank) to ensure even blank notes are shown #}
+                {{ n.note.strip() or "(blank)" }}
+            </a>
+        </li>
+        {% endfor %}
+        </ul>
+    {% else %}
+    {# If we don't have ' #}
+    <div id="no-notes">
+        Your notepad is empty!
+    </div>
+    {% endif %}
+</div>
+</body>
+</html>

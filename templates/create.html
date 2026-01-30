@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NoteFlask - Create Note</title>
+    <link rel="stylesheet" href="/styles/styles.css">
+</head>
+<body>
+<div id="container">
+    <h1><img id="logo" src="/images/notepad.png" alt="notepad">NoteFlask</h1>
+
+    <!-- We send back the data to /create as a POST -->
+    <form action="/create" method="post">
+        <textarea id="note" name="note"></textarea>
+        <div id="actions">
+            <a href="/">Cancel</a>
+            <button type="submit">Create Note</button>
+        </div>
+    </form>
+</div>
+</body>
+</html>

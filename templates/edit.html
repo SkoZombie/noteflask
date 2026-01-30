@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NoteFlask - Edit</title>
+    <link rel="stylesheet" href="/styles/styles.css">
+</head>
+<body>
+<div id="container">
+
+    <h1><img id="logo" src="/images/notepad.png" alt="notepad">NoteFlask</h1>
+
+    <!-- A separate form so we can delete this note -->
+    <div id="delete">
+        <form action="/delete" method="post">
+            <input type="hidden" name="id" value="{{ note_id }}">
+            <button type="submit">Delete Note</button>
+        </form>
+    </div>
+
+    <form action="/edit" method="post">
+        <!-- Include the note id for the one we're editing so we can save to the right note -->
+        <input type="hidden" name="id" value="{{ note_id }}">
+        <textarea id="note" name="note">{{ note }}</textarea>
+        <div id="actions">
+            <a href="/">Cancel</a>
+            <button type="submit">Save Changes</button>
+        </div>
+    </form>
+</div>
+</body>
+</html>

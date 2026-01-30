@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+html, body {
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 200;
+    background-color: #00337f;
+}
+
+#container {
+    background-color: #ffffff;
+    max-width: 450px;
+    padding: 20px;
+    margin: 20px auto;
+    border: 3px #777777 solid;
+}
+
+h1 {
+    text-align: center;
+}
+
+#create {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+#create a {
+    border: 2px #000000 solid;
+    padding: 5px;
+    background-color: #8fff8f;
+}
+
+#note {
+    width: 100%;
+    min-height: 300px;
+}
+
+#actions {
+    text-align: right;
+}
+
+#logo {
+    width: 32px;
+    height: 32px;
+}
+
+#delete button {
+    background-color: #770000;
+    color: #ffffff;
+}
+
+.note-entry {
+    /* We want our note entries on the index to just hide long text with ellipsis*/
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: inline-block;
+    max-width: 100%;
+}
